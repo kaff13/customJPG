@@ -1,0 +1,144 @@
+{
+  "version": 1,
+  "primary_seed": 20261202,
+  "models": {
+    "cnn32_s20261202": {
+      "name": "cnn32",
+      "kind": "cnn",
+      "width": 32,
+      "seed": 20261202,
+      "parameters": 10531,
+      "selected_epoch": 19,
+      "best_continuous_validation_bpsp": 4.9136378224690755,
+      "model_bytes": 45054,
+      "model_sha256": "8bade36910f471f147f7b18347208e51b6e4de0e70b2eadfd19cf2db67077057",
+      "file": "cnn32_s20261202.qnc",
+      "checkpoint": "models/checkpoints/cnn32_s20261202/best.pt"
+    },
+    "qnn32_s20261202": {
+      "name": "qnn32",
+      "kind": "qnn",
+      "width": 32,
+      "seed": 20261202,
+      "parameters": 2755,
+      "selected_epoch": 19,
+      "best_continuous_validation_bpsp": 4.949243036905925,
+      "model_bytes": 32742,
+      "model_sha256": "eab540a7a85e4bec71618d0f276195b247c40a9b21b3167af01baa92c3fcd2b9",
+      "file": "qnn32_s20261202.qqn",
+      "checkpoint": "models/checkpoints/qnn32_s20261202/best.pt"
+    },
+    "cnn16_s20261202": {
+      "name": "cnn16",
+      "kind": "cnn",
+      "width": 16,
+      "seed": 20261202,
+      "parameters": 2963,
+      "selected_epoch": 20,
+      "best_continuous_validation_bpsp": 4.92662966410319,
+      "model_bytes": 33113,
+      "model_sha256": "aef8b9702a6b218f485e1819026b6e0b9e0a6ce46d9313638281d5e4fbc64df8",
+      "file": "cnn16_s20261202.qnc",
+      "checkpoint": "models/checkpoints/cnn16_s20261202/best.pt"
+    },
+    "cnn32_s20261203": {
+      "name": "cnn32",
+      "kind": "cnn",
+      "width": 32,
+      "seed": 20261203,
+      "parameters": 10531,
+      "selected_epoch": 19,
+      "best_continuous_validation_bpsp": 4.9198765818278,
+      "model_bytes": 44922,
+      "model_sha256": "633d6fe657b07778aef7b9eacfcad0ca7a06bc9843bdb0b623e17cb29059c255",
+      "file": "cnn32_s20261203.qnc",
+      "checkpoint": "models/checkpoints/cnn32_s20261203/best.pt"
+    },
+    "qnn32_s20261203": {
+      "name": "qnn32",
+      "kind": "qnn",
+      "width": 32,
+      "seed": 20261203,
+      "parameters": 2755,
+      "selected_epoch": 18,
+      "best_continuous_validation_bpsp": 4.951397094726563,
+      "model_bytes": 32820,
+      "model_sha256": "def7350e7faad57a1b1248ab5cbcd5f9dafa194e532976e1e1148a8bff0452a9",
+      "file": "qnn32_s20261203.qqn",
+      "checkpoint": "models/checkpoints/qnn32_s20261203/best.pt"
+    },
+    "cnn16_s20261203": {
+      "name": "cnn16",
+      "kind": "cnn",
+      "width": 16,
+      "seed": 20261203,
+      "parameters": 2963,
+      "selected_epoch": 18,
+      "best_continuous_validation_bpsp": 4.943367818196615,
+      "model_bytes": 33096,
+      "model_sha256": "c613d0f432efc3690b3899ac5c46ccfdb1d9c8ec1c89eb45785eeb120bf51095",
+      "file": "cnn16_s20261203.qnc",
+      "checkpoint": "models/checkpoints/cnn16_s20261203/best.pt"
+    },
+    "cnn32_s20261204": {
+      "name": "cnn32",
+      "kind": "cnn",
+      "width": 32,
+      "seed": 20261204,
+      "parameters": 10531,
+      "selected_epoch": 20,
+      "best_continuous_validation_bpsp": 4.920139007568359,
+      "model_bytes": 44963,
+      "model_sha256": "908570ba1dd374564284e99831c810a0b371a19536c878922f236d72af51eb8d",
+      "file": "cnn32_s20261204.qnc",
+      "checkpoint": "models/checkpoints/cnn32_s20261204/best.pt"
+    },
+    "qnn32_s20261204": {
+      "name": "qnn32",
+      "kind": "qnn",
+      "width": 32,
+      "seed": 20261204,
+      "parameters": 2755,
+      "selected_epoch": 20,
+      "best_continuous_validation_bpsp": 4.945884399414062,
+      "model_bytes": 32743,
+      "model_sha256": "3b010bb533022253c6caa29e3708ec1dc3a44a7d8bb1eea3d44c61e8f200f7dc",
+      "file": "qnn32_s20261204.qqn",
+      "checkpoint": "models/checkpoints/qnn32_s20261204/best.pt"
+    },
+    "cnn16_s20261204": {
+      "name": "cnn16",
+      "kind": "cnn",
+      "width": 16,
+      "seed": 20261204,
+      "parameters": 2963,
+      "selected_epoch": 20,
+      "best_continuous_validation_bpsp": 4.934447224934896,
+      "model_bytes": 33076,
+      "model_sha256": "81e8d36be1e06b815bb3316c6af064b416f748fa027bfbd704ca693926269fa2",
+      "file": "cnn16_s20261204.qnc",
+      "checkpoint": "models/checkpoints/cnn16_s20261204/best.pt"
+    },
+    "table_global": {
+      "name": "table_global",
+      "kind": "table",
+      "file": "global.qpm",
+      "model_bytes": 2618,
+      "model_sha256": "cf063e0325fc69cf6315570db591738e01791f5d3dfab7524abc8fd6b8481b53"
+    },
+    "table_channel": {
+      "name": "table_channel",
+      "kind": "table",
+      "file": "channel.qpm",
+      "model_bytes": 6715,
+      "model_sha256": "31ab1c2b83d9f95b649dd3c1042edc64bf0d7330cb6594c2b28886d68a97a368"
+    },
+    "table_base_activity": {
+      "name": "table_base_activity",
+      "kind": "table",
+      "file": "base_activity.qpm",
+      "model_bytes": 49729,
+      "model_sha256": "2e0811d68df4faf323e7dda4269a3ea408335797706d8f7be2bbc92ffa29d4af"
+    }
+  }
+}

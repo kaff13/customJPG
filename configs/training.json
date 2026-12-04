@@ -1,0 +1,11 @@
+{
+  "models": ["cnn32", "qnn32", "cnn16"],
+  "seeds": [20261202, 20261203, 20261204],
+  "epochs": 20,
+  "batch_size": 8,
+  "learning_rate": 0.001,
+  "minimum_learning_rate": 0.0001,
+  "weight_decay": 0.0001,
+  "gradient_clip": 1.0,
+  "cpu_threads": 4
+}
