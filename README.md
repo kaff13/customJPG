@@ -4,19 +4,6 @@
 остаток; CNN/QNN выбирает вероятности для арифметического кодирования остатка.
 Восстанавливаются RGB-пиксели, байты исходного PNG и метаданные не сохраняются.
 
-## Установка
-
-Python **3.11 или 3.12**, команды из корня репозитория:
-
-```sh
-python -m venv .venv
-source .venv/bin/activate
-python -m pip install .
-```
-
-В Windows PowerShell активация: `.venv\Scripts\Activate.ps1`.
-Готовые модели включены в пакет; для использования кодека PyTorch не нужен.
-
 ## Использование
 
 Вход — однокадровый RGB PNG, 8 бит на канал.
@@ -55,26 +42,3 @@ qcodec verify image.qhn --original input.png
 | `configs/training.json` | Настройки обучения |
 | `scripts/benchmark.py` | Сравнение размеров архивов и проверка восстановления |
 | `pyproject.toml` | Зависимости и установка |
-
-## Обучение
-
-Три архитектуры × три seed; исходный рецепт: DIV2K 700 train / 100 validation,
-фиксированные кропы 256×256, 20 эпох, batch 8, AdamW. Для нового обучения укажите
-папку `DIV2K_train_HR` с 800 исходными PNG:
-
-```sh
-python -m pip install '.[train]'
-python -m qcodec.training.prepare --images /path/to/DIV2K_train_HR
-python -m qcodec.training.train
-```
-
-Подготовка воспроизводит разбиение и кропы по seed 20261202. Данные и новые
-результаты создаются в `runs/`. Trainer сохраняет best/last, историю и готовую
-модель `.qnc`/`.qqn`; продолжение запуска — `--resume`.
-
-Оценка экспортированной модели и новый benchmark:
-
-```sh
-python -m qcodec.training.evaluate --model runs/training/qnn32_s20261202/model.qqn --output runs/validation.json
-python scripts/benchmark.py --images /path/to/kodak --output runs/kodak.jsonl
-```
